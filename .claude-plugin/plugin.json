@@ -1,0 +1,22 @@
+{
+  "name": "antigravity-auth",
+  "description": "Antigravity Auth plugin for Claude Code - enables Claude and Gemini models through custom authentication",
+  "version": "1.0.0",
+  "author": {
+    "name": "HITEYY",
+    "url": "https://github.com/HITEYY"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "antigravity",
+    "authentication",
+    "llm-gateway",
+    "claude",
+    "gemini"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HITEYY/AGCC"
+  }
+}
